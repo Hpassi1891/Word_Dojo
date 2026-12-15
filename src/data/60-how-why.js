@@ -1,0 +1,51 @@
+/* ===== HOW & WHY: prepositions, collocations, grammar patterns ===== */
+QBANK.push(
+Q("how","All residents must abide ___ the society's rules.","by|with|to|for",0,"The fixed phrase is 'abide BY' a rule or decision (= follow it). 'Abide with' means to stay with someone.","abide by + rule / decision / law."),
+Q("how","The company failed to comply ___ the safety norms.","to|with|by|for",1,"'Comply WITH' a rule/request/order is the correct collocation.","comply WITH + rule / order / request."),
+Q("how","He was accused ___ stealing money from the till.","for|of|with|on",1,"The pattern is 'accuse SOMEONE OF something'. 'Charged with' also works, but 'accused with' does not.","accuse someone OF; charge someone WITH."),
+Q("how","She is capable ___ handling the entire project.","for|to|of|at",2,"'Capable OF + -ing' is the standard pattern.","capable OF + verb-ing."),
+Q("how","The Minister insisted ___ an immediate inquiry.","for|on|to|at",1,"'Insist ON' something. Never 'insist for'.","insist ON + noun / -ing."),
+Q("how","I am not aware ___ any such rule.","about|for|of|on",2,"'Aware OF' is the correct collocation.","aware OF."),
+Q("how","He prefers tea ___ coffee.","than|to|from|over than",1,"'Prefer X TO Y' — never 'prefer X than Y'.","prefer A TO B."),
+Q("how","She is senior ___ me in the bank.","than|to|from|of",1,"Latin-comparative adjectives (senior, junior, superior, inferior, prior, preferable) take 'TO', not 'than'.","senior / junior / superior / inferior TO."),
+Q("how","The two candidates differ ___ each other in their views.","to|from|with|than",1,"'Differ FROM' = be unlike. ('Differ WITH' = disagree with a person.)","differ FROM (unlike); differ WITH (disagree)."),
+Q("how","He has been suffering ___ fever since Monday.","with|from|of|by",1,"'Suffer FROM' a disease.","suffer FROM + illness."),
+Q("how","Despite the crisis, the bank succeeded ___ raising the funds.","to|in|on|at",1,"'Succeed IN + -ing' is the pattern. 'Succeed to' means to follow someone (succeed to the throne).","succeed IN doing."),
+Q("how","The meeting was postponed ___ the rain.","owing|due|on account of|because",2,"'On account of' is a preposition phrase. 'Owing' needs 'to', 'due' needs 'to', and 'because' needs 'of'. Only 'on account of' fits without more words.","owing TO / due TO / because OF / on account OF."),
+Q("how","The new rule will come ___ effect from April 1.","in|into|on|at",1,"The fixed phrase is 'come INTO effect / force'.","come INTO effect / force."),
+Q("how","He was fined for driving ___ the influence of alcohol.","in|under|beneath|with",1,"'Under the influence' is the fixed phrase.","under the influence / under pressure / under control."),
+Q("how","The teacher was angry ___ the students for being late.","on|at|with|to",2,"With a person we say 'angry WITH / at'; with a thing we say 'angry AT/ABOUT'. 'With' is the safest exam answer for people.","angry WITH a person; angry AT / ABOUT a thing."),
+Q("how","He is addicted ___ online games.","with|to|for|at",1,"'Addicted TO' is the correct pattern. Here 'to' is a preposition, so a verb after it takes -ing.","addicted TO."),
+Q("how","The Governor congratulated the team ___ their victory.","for|on|at|about",1,"'Congratulate SOMEONE ON an achievement'.","congratulate ON."),
+Q("how","They are looking forward ___ you soon.","to meet|to meeting|for meeting|at meeting",1,"In 'look forward TO', the 'to' is a preposition, so the verb that follows takes -ing.","look forward TO + -ing."),
+Q("how","He was fond ___ cricket as a boy.","to|of|with|for",1,"'Fond OF' is the fixed collocation.","fond OF."),
+Q("how","The committee will deal ___ the complaints on Monday.","on|with|to|at",1,"'Deal WITH' a problem/issue.","deal WITH."),
+Q("how","The thief was caught red-___.","handed|handing|hand|hands",0,"The idiom is 'caught red-handed' (caught in the very act).","red-handed (adj / past participle)."),
+Q("how","Choose the grammatically correct sentence.","He did not came yesterday.|He did not come yesterday.|He did not comes yesterday.|He not came yesterday.",1,"After 'did' / 'did not', the main verb stays in its base form ('come'). 'Came' is already past.","did + base verb."),
+Q("how","He has been living here ___ ten years.","since|from|for|by",2,"'For' is used with a period of time (ten years). 'Since' needs a starting point.","for + period; since + point."),
+Q("how","The Government has decided to do away ___ the old system.","from|with|to|by",1,"'Do away WITH' = abolish.","do away WITH."),
+Q("how","Hardly had he reached the station ___ the train left.","than|when|then|that",1,"'Hardly ... when / before' is correct. 'Than' pairs with 'no sooner'.","Hardly/Scarcely ... when; No sooner ... than."),
+Q("how","No sooner did he sit down ___ the phone rang.","when|than|then|as",1,"'No sooner ... THAN'.","No sooner ... than."),
+Q("how","One of my friends ___ a banker.","are|is|were|have been",1,"The subject is 'one' (singular), not 'friends'. So the singular verb 'is' is right.","One of + plural noun → singular verb."),
+Q("how","The police ___ investigating the case.","is|are|has|was",1,"'Police' is a plural noun in English and takes a plural verb.","police / cattle / people → plural verb."),
+Q("how","Each of the boys ___ given a prize.","were|was|are|have been",1,"'Each' is singular.","each / every / either / neither → singular."),
+Q("how","He asked me ___ I had finished the work.","that|whether|what|which",1,"For a yes/no indirect question, use 'whether' (or 'if').","Indirect yes/no question → whether / if."),
+Q("how","The furniture in the office ___ old.","are|is|were|have",1,"'Furniture' is uncountable, so it takes a singular verb.","furniture / information / advice / luggage / news → singular verb."),
+Q("how","I would rather ___ at home today.","stay|to stay|staying|stayed",0,"'Would rather' is followed by the base verb (without 'to').","would rather + base verb."),
+Q("how","If I ___ you, I would accept the offer.","am|was|were|be",2,"In an unreal condition we use 'were' for all persons: 'If I were you'.","If I were ... would."),
+Q("how","He is the ___ of the two brothers.","tallest|taller|more tall|most tall",1,"For TWO persons, use the comparative 'taller' (with 'the ... of the two').","Two → comparative; three or more → superlative."),
+Q("how","She gave me a piece of ___.","advices|advice|an advice|advise",1,"'Advice' is uncountable: no plural and no 'an'. The verb is 'advise'.","a piece of advice / advise (verb)."),
+Q("how","The Chairman, along with his colleagues, ___ attending the meeting.","are|were|is|have",2,"'Along with' does not make the subject plural. The subject is 'The Chairman' → singular 'is'.","along with / together with / as well as → verb agrees with first subject."),
+Q("how","He told me that he ___ the work the previous day.","finishes|had finished|has finished|will finish",1,"In reported speech a past time marker ('the previous day') needs the past perfect 'had finished'.","Reported speech: backshift tense."),
+Q("how","The man ___ she met yesterday is a doctor.","which|whom|whose|what",1,"'The man' is a person and the object of 'met' → whom (or who / that). 'Which' is for things.","Persons → who / whom / that.")
+);
+
+/* Prepositions / patterns as study cards (browsable under How & Why) */
+WORDS.push(
+W({w:"abide by",pr:"uh-BYDE by",pos:"phrasal verb",hi:"पालन करना; मानना",en:"to accept and follow a rule or decision",syn:"obey, follow, comply with, observe",ant:"violate, disobey, defy, flout",ex1:"All parties must abide by the Supreme Court's order.",ex2:"Members must ___ the rules of the club.",d:"M",ex:"CPM",c:"how",tr:"Abide BY = 'by' (rule ke saath chalna).",how:"abide BY a rule / decision / law. (Past: abided by.)"}),
+W({w:"comply with",pr:"kum-PLY with",pos:"phrasal verb",hi:"मानना; अनुपालन करना",en:"to act according to a rule or request",syn:"obey, conform, adhere to, observe",ant:"defy, violate, flout, disobey",ex1:"Banks must comply with the RBI's capital adequacy norms.",ex2:"Every factory must ___ the pollution norms.",d:"M",ex:"CPM",src:"H",c:"how",th:"economy",tr:"Comply WITH the law.",how:"comply WITH + rule / order. Noun: compliance."}),
+W({w:"adhere to",pr:"ad-HEER too",pos:"phrasal verb",hi:"पालन करना; चिपके रहना",en:"to follow a rule, belief or plan faithfully",syn:"stick to, follow, observe, uphold",ant:"deviate from, abandon, flout",ex1:"The government must adhere to the fiscal deficit target.",ex2:"Employees must ___ the code of conduct.",d:"M",ex:"CPM",c:"how",tr:"Adhesive = chipakna → adhere TO.",how:"adhere TO a rule / principle / schedule."}),
+W({w:"refrain from",pr:"rih-FRAYN from",pos:"phrasal verb",hi:"से बचना; परहेज़ करना",en:"to stop oneself from doing something",syn:"abstain, desist, avoid, hold back",ant:"indulge, continue, persist",ex1:"The panel urged leaders to refrain from inflammatory speeches.",ex2:"Passengers should ___ smoking on the platform.",d:"M",ex:"CPM",c:"how",tr:"Refrain FROM + verb-ing.",how:"refrain FROM + -ing."}),
+W({w:"consist of",pr:"kun-SIST uv",pos:"phrasal verb",hi:"से बना होना",en:"to be made up of",syn:"comprise, include, contain, be composed of",ant:"",ex1:"The panel consists of five retired judges.",ex2:"The team ___ eleven players.",d:"E",ex:"CP",c:"how",tr:"Consist OF; never 'is consisted'.",how:"consist OF (no passive). 'Comprise' is NOT followed by 'of' (the panel comprises five judges)."}),
+W({w:"insist on",pr:"in-SIST on",pos:"phrasal verb",hi:"ज़ोर देना; अड़े रहना",en:"to demand firmly",syn:"demand, stress, press, maintain",ant:"yield, concede, give in",ex1:"The Opposition insisted on a discussion on price rise.",ex2:"He ___ paying the bill himself.",d:"E",ex:"CP",c:"how",tr:"Insist ON.",how:"insist ON + noun / -ing; insist THAT + clause (base verb)."})
+);

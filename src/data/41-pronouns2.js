@@ -1,0 +1,39 @@
+/* ===== PRONOUNS (batch 3) ===== */
+LESSONS.push(
+LESSON({t:"Relative pronouns: who, which, that",hi:"संबंधवाचक सर्वनाम",pts:["who / whom / whose → people. which → things and animals. that → people or things, especially in restrictive clauses.","Use 'that' (not 'which') after: all, everything, nothing, the only, the same, superlatives: 'This is the best film that I have seen.'","A comma-separated (non-restrictive) clause uses 'which' or 'who', never 'that': 'The report, which was tabled today, is long.'","The relative pronoun agrees in number with its antecedent: 'He is one of the officers who HAVE resigned.'","'What' = 'the thing that' and has no antecedent: 'I know what you mean.'"],ex:["The man who called you is my uncle.","All that glitters is not gold.","The book, which I read last week, is excellent."]}),
+LESSON({t:"Common pronoun errors in exams",hi:"परीक्षा में आम गलतियाँ",pts:["'Me and him went' ✗ → 'He and I went' ✓ (subject case).","'Between you and I' ✗ → 'between you and me' ✓.","'Everyone brought their lunch' — exams usually prefer 'his or her'.","'Each of the students have' ✗ → 'has' ✓.","'The company has changed their policy' ✗ → 'its policy' ✓.","'Who did you give it to?' (informal) ✓ → 'To whom did you give it?' (formal).","'I myself did it' (emphatic) ✓ but 'He gave it to myself' ✗ → 'to me'.","Place 'I' last in a pair: 'Ram and I' (courtesy), but 'I and Ram' is wrong in exams."],ex:["She and I are friends.","The company has changed its policy."]}),
+LESSON({t:"Indefinite pronouns: one, none, some, any",hi:"अनिश्चयवाचक सर्वनाम",pts:["Singular: everyone, everybody, everything, someone, anyone, nobody, each, either, neither, one.","Plural: both, few, many, several.","Depends on meaning: all, some, any, none, most, more (plural with plural nouns, singular with uncountable): 'Some of the water is dirty. Some of the students are late.'","'None' takes singular or plural; exams usually prefer singular 'None of the answers IS wrong' only when meaning 'not one'.","'Little' / 'a little' (uncountable), 'few' / 'a few' (countable): a little = some; little = hardly any."],ex:["Everyone is present.","Both are correct.","Some of the milk has spilt."]})
+);
+
+QBANK.push(
+Q("pron","This is the best book ___ I have ever read.","which|that|who|whom",1,"After a superlative (best), the relative pronoun 'that' is preferred.","Superlative / all / only / same → that."),
+Q("pron","He is one of those players who ___ never given up.","has|have|is|was",1,"The relative 'who' refers to 'players' (plural), not 'one', so the verb is 'have'.","one of + plural noun + who + plural verb."),
+Q("pron","The committee has completed ___ work.","their|its|his|our",1,"A committee acting as one unit takes the singular pronoun 'its'.","Collective noun as unit → it / its."),
+Q("pron","I know the girl ___ brother is a doctor.","who|whom|whose|which",2,"'Her brother' shows possession, so the relative pronoun is 'whose'.","whose = possessive relative."),
+Q("pron","Ram, along with his friends, ___ gone to the match; he took ___ camera.","has / his|have / their|has / their|have / his",0,"'Along with' does not change the subject (Ram, singular), so 'has'; the camera is Ram's, so 'his'.","Subject + along with + noun → agree with the first subject."),
+Q("pron","Each of the girls brought ___ own lunch.","their|her|his|its",1,"'Each' is singular; the group is girls, so 'her'.","Each → singular pronoun matching gender."),
+Q("pron","Both of the brothers love ___.","themselves|each other|one another|himself",1,"Two persons loving one another: 'each other'. 'Themselves' would mean each loves himself.","Reflexive vs reciprocal."),
+Q("pron","I can finish it ___.","myself|me|my|I",0,"The emphatic reflexive 'myself' is used after the object 'it' to stress that I do it alone.","Emphatic reflexive."),
+Q("pron","It was ___ who broke the window.","he|him|his|himself",0,"After 'It was' in formal grammar we use the subject case: 'It was he who broke the window'.","It is I / he / she (formal)."),
+Q("pron","Everyone should do ___ duty.","their|his or her|our|your",1,"'Everyone' is singular, so the traditional exam answer is 'his or her'.","Everyone → his or her."),
+Q("pron","The teacher praised Anil and ___.","I|myself|me|mine",2,"'Anil and me' are objects of 'praised', so the object case 'me' is correct.","Object of verb → me."),
+Q("pron","He gave the book to ___ and ___.","she / I|her / me|her / I|she / me",1,"Both are objects of the preposition 'to', so 'her and me'.","Preposition + object case."),
+Q("pron","Is that the boy ___ you were talking about?","who|whom|whose|what",1,"'Talking about whom' — 'whom' is the object of 'about'. 'Who' is acceptable in speech, but exams prefer 'whom'.","Preposition at the end: whom."),
+Q("pron","There is ___ in the box; it is empty.","nothing|anything|something|none",0,"The box is empty, so 'nothing'. 'Anything' would need a negative verb ('there isn't anything').","nothing / not anything."),
+Q("pron","I have ___ money left; I cannot buy it.","little|a little|few|a few",0,"'Little' (hardly any) shows a negative idea; money is uncountable so 'few' is wrong.","little (negative) vs a little (some)."),
+Q("pron","I have read ___ of the books you gave me.","few|a few|little|a little",1,"Books are countable, and 'a few' gives a positive idea (some).","few / a few → countable."),
+Q("pron","Neither of them ___ ready.","are|were|is|have been",2,"'Neither' is singular, so 'is'.","Neither + singular verb."),
+Q("pron","Whose is this pen? It is ___.","me|my|mine|I",2,"After 'is' we need a possessive pronoun standing alone: 'mine'.","mine / yours / ours / theirs."),
+Q("pron","She is as tall as ___.","I|me|myself|mine",0,"'As tall as I (am)' completes in the mind; the subject case is used.","than / as + subject case."),
+Q("pron","The principal, ___ I met yesterday, is very strict.","who|whom|whose|that",1,"'Whom' is the object of 'met' and a comma-separated clause rules out 'that'.","Non-restrictive object → whom."),
+Q("pron","All ___ glitters is not gold.","that|which|what|who",0,"After 'all', the relative pronoun is 'that'.","all / everything / nothing + that."),
+Q("pron","Whoever ___ the rules will be fined.","break|breaks|have broken|are breaking",1,"'Whoever' is singular, so the verb is 'breaks'.","Whoever / whichever → singular verb.")
+);
+
+WORDS.push(
+W({w:"whichever",pr:"which-EV-er",pos:"pronoun",hi:"जो भी (चुनाव में)",en:"any one of the things or persons from a limited set",syn:"",ant:"",ex1:"Members may choose whichever of the two options suits them.",ex2:"You can take ___ seat you like.",d:"M",ex:"CPM",c:"pron",tr:"Which + ever = jo bhi.",how:"whichever + singular verb; chooses from a known set."}),
+W({w:"whatever",pr:"wot-EV-er",pos:"pronoun",hi:"जो कुछ भी",en:"anything that; no matter what",syn:"",ant:"",ex1:"Whatever the outcome, the Bench has said the process must be fair.",ex2:"___ happens, we will stay together.",d:"M",ex:"CPM",c:"pron",tr:"What + ever = kuch bhi.",how:"whatever = any thing at all."}),
+W({w:"themselves",pr:"them-SELVZ",pos:"pronoun",hi:"खुद; स्वयं (बहुवचन)",en:"reflexive form of 'they'",syn:"",ant:"",ex1:"The farmers organised themselves into a cooperative.",ex2:"The children dressed ___ for school.",d:"E",ex:"CP",c:"pron",tr:"Them + selves (plural).",how:"themselves (not 'theirselves')."}),
+W({w:"anybody",pr:"EN-ee-bod-ee",pos:"pronoun",hi:"कोई भी",en:"any person at all",syn:"",ant:"nobody",ex1:"The rule does not allow anybody to enter without a pass.",ex2:"Is ___ at home?",d:"E",ex:"C",c:"pron",tr:"Any + body.",how:"singular; used in questions and negatives."}),
+W({w:"none",pr:"nun",pos:"pronoun",hi:"कोई नहीं; एक भी नहीं",en:"not any; not one",syn:"",ant:"all, every",ex1:"None of the bidders met the eligibility conditions.",ex2:"___ of the answers is correct.",d:"M",ex:"CPM",c:"pron",tr:"None = no one.",how:"singular in exams when meaning 'not one'."})
+);
